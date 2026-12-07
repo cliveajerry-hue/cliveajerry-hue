@@ -12,7 +12,7 @@ Python, PyTorch, NumPy, networkx, GitHub Actions\
 
 **Munchie**: co-built at a hackathon with one teammate. Cloud browser agents sign into fast food rewards accounts and pull deals into one app.  
 Node.js, Express, Playwright, Steel.dev, Claude API  
-[Repo](https://github.com/cliveajerry-hue/Munchie---FFA-)
+[Repo](https://github.com/cliveajerry-hue/munchie)
 
 ## Experience
 
