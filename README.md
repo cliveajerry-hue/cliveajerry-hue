@@ -6,7 +6,9 @@ Systems Design Engineering @ Waterloo, building AI and machine learning projects
 Python, PyTorch, FastAPI, FAISS, Docker, Azure  
 [Live demo](https://alertsense.livelymushroom-8227da08.canadacentral.azurecontainerapps.io) | [Repo](https://github.com/cliveajerry-hue/alertsense)
 
-**[ServeBench](https://github.com/cliveajerry-hue/servebench)**: LLM inference service on a laptop CPU, with a FastAPI gateway in front of llama.cpp, an asyncio load tester and an eval harness. Tuned serving gave 2.5x throughput and cut median time to first token from 35.5 s to 1.5 s at 8 users. 76.6% accuracy on 500 held-out AG News questions. Python, FastAPI, llama.cpp, Prometheus, pytest.
+**ServeBench**: LLM inference service on a laptop CPU, with a FastAPI gateway in front of llama.cpp, an asyncio load tester and an eval harness. Tuned serving gave 2.5x throughput and cut median time to first token from 35.5 s to 1.5 s at 8 users, with 76.6% accuracy on 500 held-out AG News questions.\
+Python, FastAPI, llama.cpp, Prometheus, pytest\
+[Repo](https://github.com/cliveajerry-hue/servebench)
 
 **TaxiCast:** forecasts ground traffic at Toronto Pearson with a PyTorch U-Net and routes landing aircraft around busy taxiways. On 5 held-out test days, CNN-guided routes met 33% less congestion than shortest paths (simulation).\
 Python, PyTorch, NumPy, networkx, GitHub Actions\
