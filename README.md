@@ -10,6 +10,10 @@ Python, PyTorch, FastAPI, FAISS, Docker, Azure
 Python, FastAPI, llama.cpp, Prometheus, pytest\
 [Repo](https://github.com/cliveajerry-hue/servebench)
 
+**LastSeat**: ticket booking API that reproduces a double-booking race and fixes it. With 200 users going for 10 seats, 88 of 100 seats were double-booked over 10 runs. With PostgreSQL row locks it was 0.\
+Python, FastAPI, PostgreSQL, Redis, k6, Docker\
+[Repo](https://github.com/cliveajerry-hue/lastseat)
+
 **TaxiCast:** forecasts ground traffic at Toronto Pearson with a PyTorch U-Net and routes landing aircraft around busy taxiways. On 5 held-out test days, CNN-guided routes met 33% less congestion than shortest paths (simulation).\
 Python, PyTorch, NumPy, networkx, GitHub Actions\
 [Repo](https://github.com/cliveajerry-hue/taxicast)
