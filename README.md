@@ -1,4 +1,4 @@
-Systems Design Engineering @ Waterloo, building AI and machine learning projects.
+Systems Design Engineering @ Waterloo, building AI, backend and cloud projects. 
 
 ## Featured projects
 
