@@ -13,6 +13,7 @@ Python, FastAPI, llama.cpp, Prometheus, pytest\
 **SeatOps**: runs LastSeat on a 3-node Kubernetes (k3s) cluster in Azure and breaks it on purpose under load. With the main database machine off, 3 PostgreSQL copies took bookings again in 98.5 s (median of 3 runs), while a single copy stayed down for the 8 minutes the machine was off. 23,542 confirmed bookings, none lost.\
 Terraform, Azure, Kubernetes, PostgreSQL, Prometheus, Grafana, k6\
 [Repo](https://github.com/cliveajerry-hue/seatops)
+
 **LastSeat**: ticket booking API that reproduces a double-booking race and fixes it. With 200 users going for 10 seats, 88 of 100 seats were double-booked over 10 runs. With PostgreSQL row locks it was 0.\
 Python, FastAPI, PostgreSQL, Redis, k6, Docker\
 [Repo](https://github.com/cliveajerry-hue/lastseat)
